@@ -1,0 +1,15 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://reconstella.com/sitemap.xml
+
+# SEO Directives
+Disallow: /admin/
+Disallow: /private/
+Disallow: /tmp/
+
+# Allow all important pages
+Allow: /about
+Allow: /services
+Allow: /projects
+Allow: /contact
